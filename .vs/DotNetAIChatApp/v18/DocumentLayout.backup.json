@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\DotNetAIChatApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-4B5C-8D9E-234567890ABC}|server\\ChatApp.Api\\ChatApp.Api.csproj|c:\\users\\administrator\\source\\repos\\dotnetaichatapp\\server\\chatapp.api\\services\\chatclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-4B5C-8D9E-234567890ABC}|server\\ChatApp.Api\\ChatApp.Api.csproj|solutionrelative:server\\chatapp.api\\services\\chatclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-9C8D-1234567890AB}|src\\ChatApp\\ChatApp.csproj|c:\\users\\administrator\\source\\repos\\dotnetaichatapp\\src\\chatapp\\services\\chatclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-4A5B-9C8D-1234567890AB}|src\\ChatApp\\ChatApp.csproj|solutionrelative:src\\chatapp\\services\\chatclientfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d84ee353-0bef-5a41-a649-8f89aca5d84d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\DotNetAIChatApp\\server\\ChatApp.Api\\Services\\ChatClientFactory.cs",
+              "RelativeDocumentMoniker": "server\\ChatApp.Api\\Services\\ChatClientFactory.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\DotNetAIChatApp\\server\\ChatApp.Api\\Services\\ChatClientFactory.cs",
+              "RelativeToolTip": "server\\ChatApp.Api\\Services\\ChatClientFactory.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwDkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T10:25:11.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatClientFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\DotNetAIChatApp\\src\\ChatApp\\Services\\ChatClientFactory.cs",
+              "RelativeDocumentMoniker": "src\\ChatApp\\Services\\ChatClientFactory.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\DotNetAIChatApp\\src\\ChatApp\\Services\\ChatClientFactory.cs",
+              "RelativeToolTip": "src\\ChatApp\\Services\\ChatClientFactory.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwEIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T10:24:39.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

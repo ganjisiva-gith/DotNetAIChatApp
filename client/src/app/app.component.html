@@ -1,0 +1,79 @@
+<div class="app-shell">
+  <div class="window">
+
+    <!-- Signature element: terminal-style title bar carrying the app's console lineage -->
+    <header class="titlebar">
+      <div class="dots" aria-hidden="true">
+        <span class="dot dot-a"></span>
+        <span class="dot dot-b"></span>
+        <span class="dot dot-c"></span>
+      </div>
+      <span class="titlebar-text">{{ windowTitle }}</span>
+      <button
+        class="reset-btn"
+        type="button"
+        (click)="reset()"
+        [disabled]="messages().length === 0 && !isStreaming()"
+        title="Clear conversation"
+      >
+        reset
+      </button>
+    </header>
+
+    @if (configError()) {
+      <div class="banner banner-error">
+        <span class="eyebrow">config error</span>
+        {{ configError() }}
+      </div>
+    }
+
+    <!-- Message log -->
+    <main class="log" #logContainer>
+      @if (messages().length === 0 && !configError()) {
+        <div class="empty-state">
+          <p class="empty-caret">&gt;<span class="cursor"></span></p>
+          <p>Say something below to start the session.</p>
+          @if (config()) {
+            <p class="empty-meta">system prompt: "{{ config()!.systemPrompt }}"</p>
+          }
+        </div>
+      }
+
+      @for (msg of messages(); track $index) {
+        <article class="line" [class.line-user]="msg.role === 'user'" [class.line-error]="msg.error">
+          <span class="eyebrow" [class.eyebrow-user]="msg.role === 'user'">
+            {{ msg.role === 'user' ? '&gt; you' : (msg.error ? '! error' : '# ai') }}
+          </span>
+          <p class="line-content">
+            {{ msg.content }}@if (msg.pending) {<span class="cursor"></span>}
+          </p>
+        </article>
+      }
+
+      <div #scrollAnchor></div>
+    </main>
+
+    <!-- Command-line style input row -->
+    <footer class="prompt-bar">
+      <span class="prompt-caret">&gt;</span>
+      <textarea
+        #promptInput
+        class="prompt-input"
+        rows="1"
+        placeholder="Type a message… (Enter to send, Shift+Enter for a new line)"
+        [(ngModel)]="draft"
+        (input)="resizeTextarea()"
+        (keydown)="onEnter($event)"
+        [disabled]="isStreaming()"
+      ></textarea>
+
+      @if (isStreaming()) {
+        <button class="action-btn stop-btn" type="button" (click)="stop()">stop</button>
+      } @else {
+        <button class="action-btn send-btn" type="button" (click)="send()" [disabled]="!draft.trim()">
+          send
+        </button>
+      }
+    </footer>
+  </div>
+</div>

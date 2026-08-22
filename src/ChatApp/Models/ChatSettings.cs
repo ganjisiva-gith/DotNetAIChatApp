@@ -1,0 +1,26 @@
+namespace ChatApp.Models;
+
+/// <summary>
+/// Strongly typed configuration bound from the "ChatSettings" section of
+/// appsettings.json / user secrets / environment variables.
+/// </summary>
+public class ChatSettings
+{
+    /// <summary>One of: "OpenAI", "AzureOpenAI", "Ollama".</summary>
+    public string Provider { get; set; } = "OpenAI";
+
+    /// <summary>Model / deployment name, e.g. "gpt-4o-mini", "llama3.1".</summary>
+    public string Model { get; set; } = "gpt-4o-mini";
+
+    /// <summary>API key for OpenAI or Azure OpenAI. Not needed for Ollama.</summary>
+    public string? ApiKey { get; set; }
+
+    /// <summary>Required for AzureOpenAI (resource endpoint). Optional override for Ollama (defaults to localhost:11434).</summary>
+    public string? Endpoint { get; set; }
+
+    /// <summary>Instruction that sets the assistant's persona/behavior.</summary>
+    public string SystemPrompt { get; set; } = "You are a helpful, friendly AI assistant.";
+
+    /// <summary>Sampling temperature (0.0 - 2.0). Lower = more deterministic.</summary>
+    public double Temperature { get; set; } = 0.7;
+}

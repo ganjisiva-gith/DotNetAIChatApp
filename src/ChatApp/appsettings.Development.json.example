@@ -1,0 +1,10 @@
+{
+  "// _comment": "Copy this file to appsettings.Development.json to try a local model with Ollama (no API key needed).",
+  "ChatSettings": {
+    "Provider": "Ollama",
+    "Model": "llama3.1",
+    "Endpoint": "http://localhost:11434",
+    "SystemPrompt": "You are a helpful, friendly AI assistant.",
+    "Temperature": 0.7
+  }
+}
